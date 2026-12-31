@@ -1,6 +1,13 @@
 <html>
 	<head>
 		<script src="./chordJogApp.js"></script>
+		<style>
+		  /*Fix for elements in Dark Reader extension inverting incorrectly*/
+		  .finger-indicator-outline,
+      .shapes-generator .enum-input rect[fill="#ffffff"] {
+          --darkreader-inline-fill: var(--darkreader-neutral-background) !important;
+      }
+		</style>
 		<meta charset="utf-8">
 		<title>Chord Jog</title>
 	</head>
